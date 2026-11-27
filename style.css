@@ -1,0 +1,12 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Hiragino Maru Gothic ProN",sans-serif;color:#2a2238;line-height:1.8;
+background:linear-gradient(160deg,#ffe7f3,#efe6ff 50%,#e2f3ff) fixed}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+.logo{font-weight:900;font-size:28px;background:linear-gradient(90deg,#ff5fa8,#a77bff);-webkit-background-clip:text;color:transparent;text-decoration:none}
+.tag{font-size:13px;color:#8a809a;margin:2px 0 28px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:18px;margin:28px 0 6px}
+.card{background:rgba(255,255,255,.88);border-radius:6px;padding:22px 22px 10px;box-shadow:0 8px 24px rgba(120,80,170,.12)}
+.date{font-size:12px;color:#8a809a;margin-bottom:12px}
+a{color:#e0418b}
+footer{margin-top:28px;font-size:12px;color:#8a809a;text-align:center}
+nav a{margin-right:14px;font-size:13px}
